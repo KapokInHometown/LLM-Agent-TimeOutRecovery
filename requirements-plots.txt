@@ -1,0 +1,13 @@
+# Only for rebuilding the three PDF and PNG pairs. Tested with CPython 3.12.16 on macOS arm64.
+# FontTools 4.69.1 preserves the embedded font metadata from the original PDFs.
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==1.26.4
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6

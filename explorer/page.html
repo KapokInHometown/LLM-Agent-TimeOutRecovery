@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Did It Go Through? · Cost of a check</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="heading">
+    <svg width="45" height="45" viewBox="0 0 48 48" aria-hidden="true"><path d="M2 13 Q2 7 8 7 H40 Q46 7 46 13 V38 Q46 44 40 44 H8 Q2 44 2 38Z" fill="#122d49"/><path d="M13 4V11M35 4V11" stroke="#00766d" stroke-width="5" stroke-linecap="round"/><path d="M10 18H38M15 30L21 36L34 23" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    <h1 id="headline"></h1>
+  </div>
+  <div class="actions"><button id="reset"></button><button id="language"></button></div>
+</header>
+<section class="lab">
+  <div class="plot">
+    <div class="plot-top"><h2 id="metric"></h2><div id="legend"></div></div>
+    <svg id="chart" role="img" aria-labelledby="metric switch"></svg>
+    <div class="slider">
+      <label for="p" id="share"></label>
+      <output id="percent" for="p"></output>
+      <input type="range" id="p" min="0" max="1000" value="500">
+    </div>
+    <div class="conclusion" id="switch" aria-live="polite"></div>
+  </div>
+  <aside>
+    <div class="choices">
+      <fieldset id="units"></fieldset>
+      <fieldset id="rooms"></fieldset>
+      <fieldset id="query"></fieldset>
+      <fieldset id="penalty"></fieldset>
+    </div>
+    <p id="pricing"></p>
+  </aside>
+</section>
+<section class="actual">
+  <div><h2 id="summary"></h2><p id="source"></p></div>
+  <div class="table"><table><thead id="cols"></thead><tbody id="values"></tbody></table></div>
+</section>
+<details>
+  <summary id="derivation"></summary>
+  <div id="math"></div>
+</details>
+</main>
+<script>
+const observed = /*DATA*/;
+/*ENGINE*/
+/*UI*/
+</script>
+</body>
+</html>

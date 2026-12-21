@@ -1,0 +1,62 @@
+{
+  "study_date": "2026-12-13",
+  "study_timezone": "Asia/Shanghai",
+  "log_timezone": "UTC",
+  "host": {
+    "os": "macOS 27.2.1",
+    "architecture": "arm64",
+    "processor": "Apple M4",
+    "memory_gib": 16
+  },
+  "python": "3.12.16",
+  "offline_crosscheck_python": "3.9.6",
+  "runtime_dependencies": "Python standard library on macOS or Linux",
+  "optional_figures": {
+    "matplotlib": "3.11.2",
+    "numpy": "1.26.4",
+    "fonttools": "4.69.1",
+    "pinned_dependencies": "requirements-plots.txt"
+  },
+  "browser_math_verification": {
+    "node": "25.8.0"
+  },
+  "api": {
+    "provider": "OpenAI",
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "client": "urllib.request",
+    "pilot": [
+      "gpt-5.4-nano-2026-03-17",
+      "gpt-6-luna"
+    ],
+    "formal": "gpt-6-luna",
+    "model_identifier_type": "API response model ID. The Luna identifier has no immutable version suffix.",
+    "sampling_seed_sent": false,
+    "reasoning_effort": "none",
+    "store": false,
+    "timeout_seconds": 60,
+    "max_transient_retries_per_invocation": 1,
+    "sdk_retries": 0,
+    "accounting": "Integer nanodollars at the recorded per-token rates in freeze.json",
+    "price_reference": "https://developers.openai.com/api/docs/pricing"
+  },
+  "workers": {
+    "initial_pilot_blocks": 2,
+    "remaining_pilot": 8,
+    "formal": 10,
+    "ablation": 10,
+    "idempotent": 10
+  },
+  "schedule": {
+    "split_seeds": {
+      "dev": 505100,
+      "heldout": 505101
+    },
+    "repeat_labels": [
+      17,
+      73
+    ],
+    "case_order_seed": 5051,
+    "stratified_bootstrap_seed": 5051,
+    "bootstrap_draws": 10000
+  }
+}

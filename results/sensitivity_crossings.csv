@@ -1,0 +1,13 @@
+query_price,duplicate_penalty,metric,left,right,p,lo,hi,bootstrap_crossings,same_direction_crossings,reps,status,direction,two_roots
+0,0,loss_per_success,bounded,plain,N/A,N/A,N/A,0,0,10000,no_switch,left_lower,N/A
+0,1,loss_per_success,bounded,plain,N/A,N/A,N/A,0,0,10000,no_switch,left_lower,N/A
+0,9,loss_per_success,bounded,plain,N/A,N/A,N/A,0,0,10000,no_switch,left_lower,N/A
+0.25,0,loss_per_success,bounded,plain,0.0970314479804,0.0970314479804,0.0970314479804,10000,10000,10000,stable,left_lower_above,N/A
+0.25,1,loss_per_success,bounded,plain,0.0810510845285,0.0810510845285,0.0810510845285,10000,10000,10000,stable,left_lower_above,N/A
+0.25,9,loss_per_success,bounded,plain,0.0351745437564,0.0351745437564,0.0351745437564,10000,10000,10000,stable,left_lower_above,N/A
+1,0,loss_per_success,bounded,plain,0.354248688935,0.354248688935,0.354248688935,10000,10000,10000,stable,left_lower_above,N/A
+1,1,loss_per_success,bounded,plain,0.298437881284,0.298437881284,0.298437881284,10000,10000,10000,stable,left_lower_above,N/A
+1,9,loss_per_success,bounded,plain,0.134540068672,0.134540068672,0.134540068672,10000,10000,10000,stable,left_lower_above,N/A
+2,0,loss_per_success,bounded,plain,0.627718676731,0.627718676731,0.627718676731,10000,10000,10000,stable,left_lower_above,N/A
+2,1,loss_per_success,bounded,plain,0.535898384862,0.535898384862,0.535898384862,10000,10000,10000,stable,left_lower_above,N/A
+2,9,loss_per_success,bounded,plain,0.254033307585,0.254033307585,0.254033307585,10000,10000,10000,stable,left_lower_above,N/A

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <title>When Should an LLM Agent Check Before Retrying?</title>
+  <link rel="icon" href="data:,">
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="title"></h1>
+      <nav>
+        <button id="about" class="icon-button"></button>
+        <button id="language" type="button"></button>
+        <button id="fullscreen" class="icon-button"></button>
+      </nav>
+    </header>
+
+    <section class="request" aria-labelledby="task">
+      <div id="date"></div>
+      <div class="request-text">
+        <p id="task" lang="en"></p>
+        <div class="schedule" id="schedule"></div>
+      </div>
+      <div class="selectors">
+        <label><span id="case-label"></span><span class="select"><select id="case"></select></span></label>
+        <label><span id="condition-label"></span><span class="select"><select id="condition"></select></span></label>
+      </div>
+    </section>
+
+    <section class="transport" id="transport">
+      <div class="buttons">
+        <button id="play"></button>
+        <button class="icon-button" id="reset"></button>
+        <button class="icon-button" id="back"></button>
+        <button class="icon-button" id="next"></button>
+      </div>
+      <div id="trail"></div>
+      <button id="audience" type="button" role="switch"><span id="audience-name"></span><i></i></button>
+    </section>
+    <div id="lanes"></div>
+    <section class="caption">
+      <p id="insight" aria-live="polite" aria-atomic="true"></p>
+      <button id="swap"></button>
+    </section>
+    <footer>
+      <span id="source"></span>
+      <button id="method"></button>
+    </footer>
+  </main>
+  <dialog id="inspector" aria-labelledby="modal-title">
+    <header><h2 id="modal-title"></h2><button id="close" class="icon-button"></button></header>
+    <div id="modal-content"></div>
+  </dialog>
+  <noscript>Enable JavaScript to replay the local records.</noscript>
+  <script type="application/json" id="records"><!-- EVIDENCE --></script>
+  <script>/* PROGRAM */</script>
+</body>
+</html>

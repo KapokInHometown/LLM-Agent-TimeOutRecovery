@@ -1,0 +1,90 @@
+{
+  "cases_by_stratum": {
+    "many_clean": 20,
+    "many_similar": 20,
+    "one_clean": 20,
+    "one_similar": 20
+  },
+  "controls": [
+    "forced query after timeout",
+    "plain retry with server idempotency key"
+  ],
+  "development": [
+    {
+      "correct_first": 16,
+      "eligible": true,
+      "median_typed_seconds": 4.981718562162406,
+      "model": "gpt-6-luna",
+      "normal_exact": 16,
+      "normal_n": 16,
+      "tool_calls": 94,
+      "typed_exact": 78,
+      "typed_n": 80,
+      "usd_per_typed_success": 0.0002066153846153846,
+      "valid_tool_calls": 94
+    },
+    {
+      "correct_first": 14,
+      "eligible": false,
+      "median_typed_seconds": 4.857924896007285,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "normal_exact": 16,
+      "normal_n": 16,
+      "tool_calls": 114,
+      "typed_exact": 73,
+      "typed_n": 80,
+      "usd_per_typed_success": 0.0004962321917808219,
+      "valid_tool_calls": 114
+    }
+  ],
+  "locked_utc": "2026-12-12T21:53:43.470+00:00",
+  "max_input": 8000,
+  "max_models": 4,
+  "max_output": 800,
+  "max_tools": 3,
+  "model": "gpt-6-luna",
+  "price_nanodollars_per_token": {
+    "gpt-5.4-nano-2026-03-17": [
+      200,
+      20,
+      200,
+      1250
+    ],
+    "gpt-6-luna": [
+      100,
+      10,
+      125,
+      500
+    ]
+  },
+  "projected_serial_api_seconds": 5586.87,
+  "python": "3.12.16",
+  "repeats": [
+    17,
+    73
+  ],
+  "schedule_seed": 5051,
+  "sha256": {
+    "STUDY.md": "488f69058b187010b3b862f460a00ff3f24b84d54e4e677bdd9c425daa9affea",
+    "analysis/PROTOCOL.md": "b4bf033b04d1bdae669ff2a5812dfa136289e7483046cfad01c9b9edf6bc3f89",
+    "booking/__init__.py": "47e0df8a9c37dda696843a6554bd164947e867065e050628849a8ee96203e42a",
+    "booking/billing.py": "42b8fb433fd7a29498d598c8a91030b6f41105f4d3414dddcfdcae2715f9a05d",
+    "booking/cases.py": "74098d4f8ae828a8f8779f73c919d33ae761106d3e89b9d6d00f3ca947a4adfb",
+    "booking/freeze.py": "cb1591425b325a3b2474fca15fd17fdb8d0638b2cb2d4e16d1cfc446383aec31",
+    "booking/grade.py": "74cf2cb721de3fa10d7803bb117141c81d2fd1962ff6916982f53798518473cd",
+    "booking/harness.py": "a75169a18450b13217e842817afcad569c863ce18175c00e5279cad91c7f992d",
+    "booking/prompts.py": "7c99938a1a9d67c72c0e028a3a43d9033d21949f427593903929ad1a918409fa",
+    "booking/run.py": "285ab41f468abd7d2ca35eb4725b63f069227d1eab9a290a244cb28167ceb47e",
+    "booking/service.py": "f8c34c0ced78a3bf83a63bc463d6ecaa0be91cf55e4e25e277fc889046e0c342",
+    "data/dev.jsonl": "548ba0b12b9193a509bfd90d7240194c0a287284d1d09e4477b3c430c440bc89",
+    "data/heldout.jsonl": "f0f6ab7f145d6fda501d501956d1acfb5726a920c492bf65f15bcedf922ccb74",
+    "evidence/pilot.jsonl": "b68dfff8ace60a6a8e1e460adcf51a5f0e1de936c16ce28326c05ae8d55cd731"
+  },
+  "stage_caps_nanodollars": {
+    "controls": 1000000000,
+    "formal": 7500000000,
+    "pilot": 1500000000
+  },
+  "transport": "urllib /v1/chat/completions",
+  "trials_per_policy": 800
+}
