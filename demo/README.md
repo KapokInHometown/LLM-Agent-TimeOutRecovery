@@ -1,6 +1,6 @@
 # Offline trace replay
 
-Open [index.html](index.html) directly in a browser. The file contains the interface and the recorded data. It works without a network connection, API key or local server.
+Open [index.html](index.html) in a browser to replay all 2,400 main trials offline. The file includes the interface and the recorded data.
 
 ## A short live demonstration
 

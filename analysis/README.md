@@ -1,6 +1,6 @@
 # Offline analysis
 
-Run these commands from the directory that contains `analysis/`, `data/` and `evidence/`. They do not read credentials, start an agent or make network requests.
+Run these commands from the directory that contains `analysis/`, `data/` and `evidence/`. They use the archived traces to reproduce the tables and figures offline.
 
 ```sh
 python -B -m unittest -v analysis.test_analysis

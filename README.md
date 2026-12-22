@@ -4,13 +4,13 @@ A meeting-room service timed out. Did the request fail, or did the service lose 
 
 **The model checked after all 320 timeouts. It still missed 43 bookings.** In each miss, the schedule contained only the old reservation and the model stopped. A rule that excluded the known ID and retried an absent write produced 320 exact states. It still returned 21 incorrect or incomplete answers.
 
-This repository contains a two-tool Python agent, a simulated booking service and a matched experiment for [CSC5051, project A4](https://nlp-course-cuhksz.github.io/final-project.html#A4) at The Chinese University of Hong Kong, Shenzhen, Fall 2026. No live booking service or agent framework is involved.
+The Python agent can book a room and look up existing reservations. We compare three recovery policies on the same requests in a simulated booking service.
 
 ![Recorded example with the three policies side by side](demo/replay.png)
 
 ## Reproduce the main table offline
 
-Use a local copy of this directory. Python 3.12.16 on macOS was the original environment. The tables, tests and replay builders use the standard library. No credentials or network access are needed for the following command.
+Run the command below from the repository root. The tables, tests and replay builders run offline with the Python standard library. We used Python 3.12.16 on macOS.
 
 ```sh
 python3 -B -m analysis.main
@@ -134,7 +134,7 @@ Installing packages may require a network connection. Plotting runs locally. Wit
 
 The following procedure makes new API requests only after you supply `--paid`. Use a new directory and a separate spending authorization. Check current prices and model availability first. The cap uses the dated rates in the manifest. A fresh execution may return different model answers.
 
-1. Run `python3 -B prepare_rerun.py ../booking-replication`. This offline step copies the locked design and original pilot, with no held-out results or keys.
+1. Run `python3 -B prepare_rerun.py ../booking-replication` to create a separate workspace with the frozen design and original pilot records.
 2. Enter the new directory with `cd ../booking-replication`. Provide `BOOKING_KEY_FILE` in your shell environment. Its value is the absolute path of an external file containing a single `CHATGPTKEY` assignment. Keep that file outside this directory.
 3. Use the following commands on macOS or Linux. Stop if a step fails. To resume an interrupted stage, run the same command in the same directory.
 
@@ -152,4 +152,4 @@ The journal reserves the maximum charge for each attempt before dispatch. Pilot,
 
 [ReAct](https://arxiv.org/abs/2210.03629) motivates the action loop. [τ-bench](https://arxiv.org/abs/2406.12045) evaluates stateful tool use. [Sun's paired benchmark](https://github.com/shushuyang231/ambiguous-tool-outcomes-benchmark), [LIMBO](https://arxiv.org/abs/2609.29095), [RetryBench](https://arxiv.org/abs/2610.15884) and [verified tool calls](https://arxiv.org/abs/2608.02645) study closely related failures. This project adds a controlled room-inventory comparison, analysis of behavior after a successful read and an explicit cost threshold. We used the [function-calling documentation](https://developers.openai.com/api/docs/guides/function-calling) and consulted [Stripe's idempotency documentation](https://docs.stripe.com/api/idempotent_requests) for the separate keyed control.
 
-OpenAI Codex generated implementation, synthetic cases, tests, analysis, visualizations and documentation under human direction. The evaluation uses deterministic state checks. The archive contains no real booking data, credentials or course materials. This student project acknowledges CSC5051 at CUHK-Shenzhen.
+We conducted this study for [CSC5051, project A4](https://nlp-course-cuhksz.github.io/final-project.html#A4) at The Chinese University of Hong Kong, Shenzhen, in Fall 2026. Under human direction, OpenAI Codex generated the implementation, synthetic cases, tests, analysis, visualizations and documentation. The evaluation uses deterministic state checks.
